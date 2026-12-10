@@ -1,0 +1,2328 @@
+{
+  "snapshot": "2026-12-03",
+  "archive_sha256": "b68492020d77fd67dd026fbeea5b30ec499f6bd432337dc11a95c1e72770d227",
+  "description": "Exact title/year/URL transcription of the snapshot bibliography, not independent verification. Section mentions refer to citation keys found in the application and domain benchmark source files; a mention is not proof of resource type or coverage. Some publications have distinct release and paper entries. Legacy URL identity and title-only matches are explicitly distinguished.",
+  "records": [
+    {
+      "citation_key": "r1",
+      "title": "SWE-agent: Agent-Computer interfaces enable automated software engineering",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2405.15793",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "yang2024sweagent",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r2",
+      "title": "CAD-Recode: Reverse engineering CAD code from point clouds",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2412.14042",
+      "application_section_mentions": [
+        "cad_and_3d"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "rukhovich2024cadrecode",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r3",
+      "title": "Code as policies: Language model programs for embodied control",
+      "year": "2022",
+      "url": "https://arxiv.org/abs/2209.07753v4",
+      "application_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "liang2022cap",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r4",
+      "title": "Executable code actions elicit better LLM agents",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2402.01030",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "wang2024codeact",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r5",
+      "title": "AppWorld: A controllable world of apps and people for benchmarking interactive coding agents",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2407.18901",
+      "application_section_mentions": [
+        "web_and_software"
+      ],
+      "benchmark_section_mentions": [
+        "web_and_software"
+      ],
+      "legacy_catalog_matches": [
+        {
+          "id": "trivedi2024appworld",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r6",
+      "title": "WorldDraft: If code builds the world, can video models just render it?",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.16217",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "hou2026worlddraft",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r7",
+      "title": "Aligning Constraint Generation with Design Intent in Parametric CAD",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2504.13178v2",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r8",
+      "title": "A Survey on Large Language Models for Code Generation",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2406.00515v2",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r9",
+      "title": "LLMs Meet Multimodal Generation and Editing: A Survey",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2405.19334v2",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r10",
+      "title": "If LLM is the wizard, then code is the wand: A survey on how code empowers large language models to serve as intelligent agents",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2401.00812",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r11",
+      "title": "Code as agent harness",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2605.18747",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r12",
+      "title": "Beyond NL2Code: A structured survey of multimodal code intelligence",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2606.15932",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r13",
+      "title": "Agentic artifact creation: Systems, evaluation, principles, and opportunities",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2608.28122",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r14",
+      "title": "A comprehensive survey of agents for computer use: Foundations, challenges, and future directions",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2501.16150",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r15",
+      "title": "Remotion Documentation",
+      "year": "2026",
+      "url": "https://www.remotion.dev/docs/",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r16",
+      "title": "Seedance 2.5",
+      "year": "2026",
+      "url": "https://seed.bytedance.com/en/seedance2_5",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r17",
+      "title": "VideoCoCo: Code-as-CoT for Physically-Consistent video generation via an agentic Dual-Engine system",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2607.27380",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "li2026videococo",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r18",
+      "title": "One-take creation, flexible referencing: Introducing Seedance 2.5",
+      "year": "2026",
+      "url": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r19",
+      "title": "GameCraft-Bench: Can agents build playable games end-to-end in a real game engine?",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2606.17861v1",
+      "application_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "benchmark_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r20",
+      "title": "CADSmith: Multi-Agent CAD generation with programmatic geometric validation",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2603.26512",
+      "application_section_mentions": [
+        "cad_and_3d"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "barkley2026cadsmith",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r21",
+      "title": "VibeVideoBench: Evaluating multimodal agents on Code-Driven video generation",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2610.35864",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [
+        "audio_and_video"
+      ],
+      "legacy_catalog_matches": [
+        {
+          "id": "diao2026vibevideobench",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r22",
+      "title": "CodeBERT: A Pre-Trained Model for Programming and Natural Languages",
+      "year": "2020",
+      "url": "https://arxiv.org/abs/2002.08155",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r23",
+      "title": "CodeT5: Identifier-aware Unified Pretrained Encoder-Decoder Models for Code Understanding and Generation",
+      "year": "2021",
+      "url": "https://arxiv.org/abs/2109.00859",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r24",
+      "title": "Evaluating large language models trained on code",
+      "year": "2021",
+      "url": "https://arxiv.org/abs/2107.03374",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r25",
+      "title": "Program Synthesis with Large Language Models",
+      "year": "2021",
+      "url": "https://arxiv.org/abs/2108.07732",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r26",
+      "title": "RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation",
+      "year": "2023",
+      "url": "https://aclanthology.org/2023.emnlp-main.151/",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r27",
+      "title": "RepoBench: Benchmarking Repository-Level Code Auto-Completion Systems",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2306.03091",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r28",
+      "title": "CrossCodeEval: A Diverse and Multilingual Benchmark for Cross-File Code Completion",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2310.11248",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r29",
+      "title": "SWE-bench: Can language models resolve Real-World GitHub issues?",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2310.06770",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [
+        "software_engineering"
+      ],
+      "legacy_catalog_matches": [
+        {
+          "id": "jimenez2024swebench",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r30",
+      "title": "AutoCodeRover: Autonomous Program Improvement",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2404.05427",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r31",
+      "title": "Agentless: Demystifying LLM-based software engineering agents",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2407.01489",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "xia2024agentless",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r32",
+      "title": "NL2Repo-Bench: Towards Long-Horizon Repository Generation Evaluation of Coding Agents",
+      "year": "2026",
+      "url": "https://proceedings.mlr.press/v306/ding26j.html",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r33",
+      "title": "E2E-SWE: Benchmarking LLMs on Building Working Codebases from Scratch",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2609.38335",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r34",
+      "title": "SWE-EVO: Benchmarking Coding Agents in Long-Horizon Software Evolution Scenarios",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2512.18470",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r35",
+      "title": "Competition-Level Code Generation with AlphaCode",
+      "year": "2022",
+      "url": "https://arxiv.org/abs/2203.07814",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r36",
+      "title": "Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models for Code Generation",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2305.01210",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r37",
+      "title": "LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2403.07974",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r38",
+      "title": "ChatDev: Communicative Agents for Software Development",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2307.07924",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r39",
+      "title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2308.00352",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r40",
+      "title": "CoverUp: Effective High Coverage Test Generation for Python",
+      "year": "2025",
+      "url": "https://doi.org/10.1145/3729398",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r41",
+      "title": "SWE Atlas: Benchmarking Coding Agents Beyond Issue Resolution",
+      "year": "2026",
+      "url": "https://labs.scale.com/papers/sweatlas",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r42",
+      "title": "SWE-Bench-CL: Continual learning for coding agents",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2507.00014",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r43",
+      "title": "OpenHands: An open platform for AI software developers as generalist agents",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2407.16741",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "wang2024openhands",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r44",
+      "title": "MASAI: Modular Architecture for Software-engineering AI Agents",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2406.11638",
+      "application_section_mentions": [
+        "software_engineering"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r45",
+      "title": "Training software engineering agents and verifiers with SWE-Gym",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2412.21139",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "pan2024swegym",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r46",
+      "title": "R2E-Gym: Procedural environments and hybrid verifiers for scaling Open-Weights SWE agents",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2504.07164",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "jain2025r2egym",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r47",
+      "title": "SWE-smith: Scaling data for software engineering agents",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2504.21798",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "yang2025swesmith",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r48",
+      "title": "SWE-rebench: An automated pipeline for task collection and decontaminated evaluation of software engineering agents",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2505.20411",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "badertdinov2025rebench",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r49",
+      "title": "R2E-Gym: Project Release",
+      "year": "2025",
+      "url": "https://r2e-gym.github.io/",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r50",
+      "title": "RepoLaunch: Automating Build and Management of Code Repositories across Languages and Platforms",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2603.05026",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r51",
+      "title": "SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2502.18449v2",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r52",
+      "title": "SWE-TRACE: Optimizing Long-Horizon SWE Agents Through Rubric Process Reward Models and Heuristic Test-Time Scaling",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2604.14820",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r53",
+      "title": "Introducing SWE-bench Verified",
+      "year": "2024",
+      "url": "https://openai.com/index/introducing-swe-bench-verified/",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [
+        "software_engineering"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r54",
+      "title": "SWE-bench Multimodal (v2 release)",
+      "year": "2026",
+      "url": "https://www.swebench.com/multimodal",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [
+        "software_engineering"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r55",
+      "title": "SWE-Bench pro: Can AI agents solve Long-Horizon software engineering tasks?",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2509.16941",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [
+        "software_engineering"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r56",
+      "title": "SWE-Bench Pro V2: A Cleaner, Harder-to-Game Leaderboard",
+      "year": "2026",
+      "url": "https://labs.scale.com/blog/swe-bench-pro-v2",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [
+        "software_engineering"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r57",
+      "title": "Terminal-Bench: Benchmarking agents on hard, realistic tasks in command line interfaces",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2601.11868",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [
+        "software_engineering"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r58",
+      "title": "Time Horizon Evaluations",
+      "year": "2026",
+      "url": "https://metr.org/time-horizons/",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [
+        "software_engineering"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r59",
+      "title": "SWE-bench goes live!",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2505.23419",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [
+        "software_engineering"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r60",
+      "title": "Why we no longer evaluate SWE-bench Verified",
+      "year": "2026",
+      "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [
+        "software_engineering"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r61",
+      "title": "Separating signal from noise in coding evaluations",
+      "year": "2026",
+      "url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations/",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [
+        "software_engineering"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r62",
+      "title": "VISTA: An End-to-End benchmark for visual Spec-to-Web-App coding agents",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2605.26144v4",
+      "application_section_mentions": [
+        "web_and_software"
+      ],
+      "benchmark_section_mentions": [
+        "web_and_software"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r63",
+      "title": "Design2Code: Benchmarking multimodal code generation for automated Front-End engineering",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2403.03163",
+      "application_section_mentions": [
+        "web_and_software"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "si2024design2code",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r64",
+      "title": "Interaction2Code: Benchmarking MLLM-based interactive webpage code generation from interactive prototyping",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2411.03292",
+      "application_section_mentions": [
+        "web_and_software"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "xiao2024interaction2code",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r65",
+      "title": "EvoWeb: A benchmark for coding agents on evolving web applications",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2610.16402v1",
+      "application_section_mentions": [
+        "web_and_software"
+      ],
+      "benchmark_section_mentions": [
+        "web_and_software"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r66",
+      "title": "Webwright: A terminal is all you need for web agents. Microsoft Research",
+      "year": "2026",
+      "url": "https://www.microsoft.com/en-us/research/articles/webwright-a-terminal-is-all-you-need-for-web-agents/",
+      "application_section_mentions": [
+        "web_and_software"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r67",
+      "title": "Mind2Web: Towards a generalist agent for the web",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2306.06070",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [
+        "web_and_software"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r68",
+      "title": "WebArena: A realistic web environment for building autonomous agents",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2307.13854",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [
+        "web_and_software"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r69",
+      "title": "OSWorld: Benchmarking multimodal agents for Open-Ended tasks in real computer environments",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2404.07972",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [
+        "web_and_software"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r70",
+      "title": "DeTikZify: Synthesizing graphics programs for scientific figures and sketches with TikZ",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2405.15306v3",
+      "application_section_mentions": [
+        "documents_and_data"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "belouadi2024detikzify",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r71",
+      "title": "StarVector: Generating scalable vector graphics code from images and text",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2312.11556v4",
+      "application_section_mentions": [
+        "documents_and_data"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "rodriguez2023starvector",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r72",
+      "title": "GVR-Coder: A Visual-Feedback framework for structured SVG generation in complex document and meeting scenarios",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2607.28073v1",
+      "application_section_mentions": [
+        "documents_and_data"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r73",
+      "title": "MatPlotAgent: Method and evaluation for LLM-Based agentic scientific data visualization",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2402.11453v3",
+      "application_section_mentions": [
+        "documents_and_data"
+      ],
+      "benchmark_section_mentions": [
+        "documents_and_data"
+      ],
+      "legacy_catalog_matches": [
+        {
+          "id": "yang2024matplotagent",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r74",
+      "title": "Data formulator: Ai-powered concept-driven visualization authoring",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2309.10094v2",
+      "application_section_mentions": [
+        "documents_and_data"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r75",
+      "title": "IChart2Code: Benchmarking multimodal large language models for interactive chart code generation",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2609.32413v1",
+      "application_section_mentions": [
+        "documents_and_data"
+      ],
+      "benchmark_section_mentions": [
+        "documents_and_data"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r76",
+      "title": "PPTAgent: Generating and evaluating presentations beyond Text-to-Slides",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2501.03936v3",
+      "application_section_mentions": [
+        "documents_and_data"
+      ],
+      "benchmark_section_mentions": [
+        "documents_and_data"
+      ],
+      "legacy_catalog_matches": [
+        {
+          "id": "zheng2025pptagent",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r77",
+      "title": "Auto-Present: Designing structured visuals from scratch",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2501.00912v2",
+      "application_section_mentions": [
+        "documents_and_data"
+      ],
+      "benchmark_section_mentions": [
+        "documents_and_data"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r78",
+      "title": "ReDeck: Step-Level Render-Grounded refinement for Document-to-Slide generation",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2609.00194v2",
+      "application_section_mentions": [
+        "documents_and_data"
+      ],
+      "benchmark_section_mentions": [
+        "documents_and_data"
+      ],
+      "legacy_catalog_matches": [
+        {
+          "id": "tian2026redeck",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r79",
+      "title": "Paper2Poster: Towards multimodal poster automation from scientific papers",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2505.21497v2",
+      "application_section_mentions": [
+        "documents_and_data"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "pang2025paper2poster",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r80",
+      "title": "ChartMimic: Evaluating LMM’s Cross-Modal reasoning capability via Chart-to-Code generation",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2406.09961v2",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [
+        "documents_and_data"
+      ],
+      "legacy_catalog_matches": [
+        {
+          "id": "yang2024chartmimic",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r81",
+      "title": "DECKBench: Benchmarking Multi-Agent frameworks for academic slide generation and editing",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2602.13318v1",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [
+        "documents_and_data"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r82",
+      "title": "SpreadsheetBench: Towards challenging real world spreadsheet manipulation",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2406.14991v2",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [
+        "documents_and_data"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r83",
+      "title": "Simple and Controllable Music Generation",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2306.05284",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r84",
+      "title": "VideoComposer: Compositional Video Synthesis with Motion Controllability",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2306.02018",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r85",
+      "title": "Music Transformer",
+      "year": "2018",
+      "url": "https://arxiv.org/abs/1809.04281",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r86",
+      "title": "MuseCoco: Generating Symbolic Music from Text",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2306.00110",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r87",
+      "title": "ChatMusician: Understanding and generating music intrinsically with LLM",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2402.16153",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "yuan2024chatmusician",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r88",
+      "title": "Creative Text-to-Audio Generation via Synthesizer Programming",
+      "year": "2024",
+      "url": "https://proceedings.mlr.press/v235/cherep24a.html",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r89",
+      "title": "WavCraft: Audio Editing and Generation with Large Language Models",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2403.09527",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r90",
+      "title": "LAVE: LLM-Powered Agent Assistance and Language Augmentation for Video Editing",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2402.10294",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r91",
+      "title": "TheoremExplainAgent: Towards Video-based multimodal explanations for LLM theorem understanding",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2502.19400",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "ku2025tea",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r92",
+      "title": "Code2Video: A Code-centric Paradigm for Educational Video Creation",
+      "year": "2026",
+      "url": "https://proceedings.mlr.press/v306/chen26bx.html",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r93",
+      "title": "NotaGen: Advancing Musicality in Symbolic Music Generation with Large Language Model Training Paradigms",
+      "year": "2025",
+      "url": "https://ijcai.org/proceedings/2025/1134",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r94",
+      "title": "Benchmarking LLM Code Generation for Audio Programming with Visual Dataflow Languages",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2409.00856",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r95",
+      "title": "ALGOGEN: Tool-Generated Verifiable Traces for Reliable Algorithm Visualization",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2605.12159",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r96",
+      "title": "Text2FX: Harnessing CLAP Embeddings for Text-Guided Audio Effects",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2409.18847v2",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r97",
+      "title": "LLM2Fx-Tools: Tool Calling For Music Post-Production",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2512.01559v2",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r98",
+      "title": "DAWZY: A New Addition to AI powered \"Human in the Loop\" Music Co-creation",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2512.03289",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r99",
+      "title": "Agentic Music Post-Production",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2610.29093",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r100",
+      "title": "HyperFrames",
+      "year": "2026",
+      "url": "https://hyperframes.heygen.com/",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r101",
+      "title": "MusiConGen: Rhythm and Chord Control for Transformer-Based Text-to-Music Generation",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2407.15060",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r102",
+      "title": "Code world model: Coding agent as world brain",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2608.25927",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r103",
+      "title": "Video-Coder: Reinforcing agentic coding for video generation",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.09894",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "wang2026videocoder",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r104",
+      "title": "MuPT: A Generative Symbolic Music Pretrained Transformer",
+      "year": "2025",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/73f6f8897896f7bda86ea7d1ebc1dc4f-Abstract-Conference.html",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r105",
+      "title": "Text2midi: Generating Symbolic Music from Captions",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2412.16526",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r106",
+      "title": "ABC-Eval: Benchmarking Large Language Models on Symbolic Music Understanding and Instruction Following",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2509.23350",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r107",
+      "title": "SuperCollider Documentation",
+      "year": "2026",
+      "url": "https://doc.sccode.org/",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r108",
+      "title": "Faust Documentation",
+      "year": "2026",
+      "url": "https://faustdoc.grame.fr/",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r109",
+      "title": "PhysicsSolutionAgent: Towards Multimodal Explanations for Numerical Physics Problem Solving",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2601.13453",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r110",
+      "title": "See Before You Code: Learning Visual Priors for Spatially Aware Educational Animation Generation",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2605.15585",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r111",
+      "title": "Animation2Code: Evaluating Temporal Visual Reasoning in Video-to-Code Generation",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2606.28593v2",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [
+        "audio_and_video"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r112",
+      "title": "RIME: Enabling Large-Scale Agentic Music Post-Production",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2607.19605v3",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r113",
+      "title": "VideoAgent: All-in-One Framework for Video Understanding and Editing",
+      "year": "2026",
+      "url": "https://aclanthology.org/2026.emnlp-main.949/",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r114",
+      "title": "VibePrevisBench: Evaluating agentic coding for 4D scene generation in Blender",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.15789",
+      "application_section_mentions": [
+        "audio_and_video"
+      ],
+      "benchmark_section_mentions": [
+        "audio_and_video"
+      ],
+      "legacy_catalog_matches": [
+        {
+          "id": "chen2026vibeprevisbench",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r115",
+      "title": "ManimCode: Learning Visual Self-Correction for Educational Animation",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.08294",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r116",
+      "title": "PhysOPSD: Code as Privilege for Physically Plausible Video Generation",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.12411",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r117",
+      "title": "PRISM: A Benchmark for Programmatic Spatial-Temporal Reasoning",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2605.19382",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [
+        "audio_and_video"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r118",
+      "title": "Code2Video-Compass: A Comprehensive Benchmark for General-Purpose Code-Based Video Generation across T2V, I2V, and V2V",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2610.28416",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r119",
+      "title": "VBench: Comprehensive benchmark suite for video generative models",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2311.17982",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [
+        "audio_and_video"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r120",
+      "title": "Generating CAD code with Vision-Language models for 3D designs",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2410.05340",
+      "application_section_mentions": [
+        "cad_and_3d"
+      ],
+      "benchmark_section_mentions": [
+        "cad_and_3d"
+      ],
+      "legacy_catalog_matches": [
+        {
+          "id": "alrashedy2024cadcodeverify",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r121",
+      "title": "CIT-CAD: Constraint intent Tree-based CAD code generation and verification",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2609.07434",
+      "application_section_mentions": [
+        "cad_and_3d"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r122",
+      "title": "Parametric CAD Bench v3: Evaluating agentic parametric CAD authoring from text and engineering drawings",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.02659v1",
+      "application_section_mentions": [
+        "cad_and_3d"
+      ],
+      "benchmark_section_mentions": [
+        "cad_and_3d"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r123",
+      "title": "Testing Claude on real-world electronics design",
+      "year": "2026",
+      "url": "https://www.anthropic.com/research/claude-electronics-design",
+      "application_section_mentions": [
+        "cad_and_3d"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r124",
+      "title": "3D-GPT: Procedural 3D modeling with large language models",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2310.12945",
+      "application_section_mentions": [
+        "cad_and_3d"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "sun20233dgpt",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r125",
+      "title": "SceneCraft: An LLM agent for synthesizing 3D scene as Blender code",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2403.01248",
+      "application_section_mentions": [
+        "cad_and_3d"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r126",
+      "title": "SceneCode: Executable world programs for editable indoor scenes with articulated objects",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2605.19587",
+      "application_section_mentions": [
+        "cad_and_3d"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r127",
+      "title": "Intent2CAD: How Semantic-Parametric supervision shapes Text-to-CAD generation",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.03449",
+      "application_section_mentions": [
+        "cad_and_3d"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "yang2026intent2cad",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r128",
+      "title": "BlenderGym: Benchmarking foundational model systems for graphics editing",
+      "year": "2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Gu_BlenderGym_Benchmarking_Foundational_Model_Systems_for_Graphics_Editing_CVPR_2025_paper.html",
+      "application_section_mentions": [
+        "cad_and_3d"
+      ],
+      "benchmark_section_mentions": [
+        "cad_and_3d"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r129",
+      "title": "Text-to-CAD evaluation with CADTests",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2605.07807",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "mallis2026cadtests",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r130",
+      "title": "DeepCAD: A deep generative network for Computer-Aided design models",
+      "year": "2021",
+      "url": "https://arxiv.org/abs/2105.09492",
+      "application_section_mentions": [
+        "cad_and_3d"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "wu2021deepcad",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r131",
+      "title": "Text2CAD: Generating sequential CAD models from Beginner-to-Expert level text prompts",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2409.17106",
+      "application_section_mentions": [
+        "cad_and_3d"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "khan2024text2cad",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r132",
+      "title": "Code2Games: Enabling coding agents for gaming world generation",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2610.05033v1",
+      "application_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "wu2026code2games",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r133",
+      "title": "GameDevBench: Evaluating agentic capabilities through game development",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2602.11103v2",
+      "application_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "benchmark_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r134",
+      "title": "GameGen-Verifier: Parallel Keypoint-Based verification for LLM-Generated games via runtime state injection",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2605.07442v1",
+      "application_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "benchmark_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r135",
+      "title": "Voyager: An open-ended embodied agent with large language models",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2305.16291v2",
+      "application_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "wang2023voyager",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r136",
+      "title": "WorldCoder, a Model-Based LLM agent: Building world models by writing code and interacting with the environment",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2402.12275v3",
+      "application_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "tang2024worldcoder",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r137",
+      "title": "GenSim: Generating robotic simulation tasks via large language models",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2310.01361v2",
+      "application_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "wang2023gensim",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r138",
+      "title": "GenSim2: Scaling robot data generation with multi-modal and reasoning LLMs",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2410.03645v1",
+      "application_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r139",
+      "title": "Eureka: Human-Level reward design via coding large language models",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2310.12931v2",
+      "application_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "ma2023eureka",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r140",
+      "title": "DrEureka: Language model guided sim-to-real transfer",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2406.01967v1",
+      "application_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r141",
+      "title": "CodeActionBench: Evaluating agentic Code-as-Policy for embodied manipulation",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2609.33807v1",
+      "application_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "benchmark_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r142",
+      "title": "ACE-CaP-0: Real-World Code-as-Policies in the era of experience",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.16872v1",
+      "application_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "benchmark_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r143",
+      "title": "SEAR: Self-Evolving agentic robotics",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2610.18792v1",
+      "application_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "benchmark_section_mentions": [
+        "games_and_embodiment"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r144",
+      "title": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2504.08066",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r145",
+      "title": "LLM-SR: Scientific Equation Discovery via Programming with Large Language Models",
+      "year": "2025",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/28df8e730c054c5331855fd4d5403ba9-Abstract-Conference.html",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [
+        "scientific_workflows"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r146",
+      "title": "ChatCFD: A Large Language Model-Driven Agent for End-to-End Computational Fluid Dynamics Automation with Structured Knowledge and Reasoning",
+      "year": "2026",
+      "url": "https://doi.org/10.1002/aidi.202500174",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [
+        "scientific_workflows"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r147",
+      "title": "Quantum ESPRESSO pw.x in Rust",
+      "year": "2026",
+      "url": "https://www.frontierswe.com/tasks/qe-pwx-rust",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [
+        "scientific_workflows"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r148",
+      "title": "AI-driven robotics for optics",
+      "year": "2026",
+      "url": "https://doi.org/10.1126/sciadv.aee1381",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r149",
+      "title": "Multi-Agent System for Cosmological Parameter Analysis",
+      "year": "2024",
+      "url": "https://arxiv.org/html/2412.00431v2",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [
+        "scientific_workflows"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r150",
+      "title": "Many AI analysts, one dataset: Navigating the agentic data science multiverse",
+      "year": "2026",
+      "url": "https://doi.org/10.1073/pnas.2606495123",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r151",
+      "title": "Safely scaling multi-agent teams with Claude Fable 5.2",
+      "year": "2026",
+      "url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r152",
+      "title": "Advancing Mathematics Research with AI-Driven Formal Proof Search",
+      "year": "2026",
+      "url": "https://arxiv.org/html/2605.22763v2",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [
+        "scientific_workflows"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r153",
+      "title": "Enhancing Automated Paper Reproduction via Prompt-Free Collaborative Agents",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2512.02812",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r154",
+      "title": "LLM-SRBench: A New Benchmark for Scientific Equation Discovery with Large Language Models",
+      "year": "2025",
+      "url": "https://proceedings.mlr.press/v267/shojaee25a.html",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [
+        "scientific_workflows"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r155",
+      "title": "PaperBench: Evaluating AI’s Ability to Replicate AI Research",
+      "year": "2025",
+      "url": "https://proceedings.mlr.press/v267/starace25a.html",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [
+        "scientific_workflows"
+      ],
+      "legacy_catalog_matches": [
+        {
+          "id": "starace2025paperbench",
+          "basis": "title_match_review_version"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r156",
+      "title": "CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark",
+      "year": "2025",
+      "url": "https://openreview.net/pdf/b1a119d5a1f69cf6a092fea074df24e2c203679f.pdf",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [
+        "scientific_workflows"
+      ],
+      "legacy_catalog_matches": [
+        {
+          "id": "siegel2024corebench",
+          "basis": "title_match_review_version"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r157",
+      "title": "The State of Open Science in Software Engineering Research: A Case Study of ICSE Artifacts",
+      "year": "2026",
+      "url": "https://doi.org/10.1145/3744916.3787813",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r158",
+      "title": "Diagnosing silent errors in replication packages: Evidence from an AI agent",
+      "year": "2026",
+      "url": "https://doi.org/10.1016/j.econlet.2026.113266",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r159",
+      "title": "A Large-Scale Study About Quality and Reproducibility of Jupyter Notebooks",
+      "year": "2019",
+      "url": "https://doi.org/10.1109/MSR.2019.00077",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r160",
+      "title": "Assessing and restoring reproducibility of Jupyter notebooks",
+      "year": "2020",
+      "url": "https://doi.org/10.1145/3324884.3416585",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r161",
+      "title": "Recording provenance of workflow runs with RO-Crate",
+      "year": "2024",
+      "url": "https://doi.org/10.1371/journal.pone.0309210",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r162",
+      "title": "The Lean 4 Theorem Prover and Programming Language",
+      "year": "2021",
+      "url": "https://doi.org/10.1007/978-3-030-79876-5_37",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r163",
+      "title": "Validating a Lean Proof",
+      "year": "n.d.",
+      "url": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [
+        "scientific_workflows"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r164",
+      "title": "DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition",
+      "year": "2025",
+      "url": "https://arxiv.org/html/2504.21801v2",
+      "application_section_mentions": [
+        "scientific_workflows"
+      ],
+      "benchmark_section_mentions": [
+        "scientific_workflows"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r165",
+      "title": "Reason-SVG: Enhancing structured reasoning for vector graphics generation with reinforcement learning",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2505.24499",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [
+        {
+          "id": "xing2025reasonsvg",
+          "basis": "source_url_identity"
+        }
+      ],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r166",
+      "title": "RoboDojo: A unified Sim-and-Real benchmark for comprehensive evaluation of generalist robot manipulation policies",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2607.04434",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r167",
+      "title": "ScienceAgent-Bench: Toward rigorous assessment of language agents for data-driven scientific discovery",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2410.05080v3",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [
+        "scientific_workflows"
+      ],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r168",
+      "title": "Pixels or code? benchmarking instruction-guided visual artifact operation",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2610.16444v1",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r169",
+      "title": "ToolGate: Contract-grounded and verified tool execution for LLMs",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2601.04688v1",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r170",
+      "title": "Evaluating test-time scaling of general LLM agents",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2602.18998v2",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r171",
+      "title": "AgentVQA: A unified benchmark for agentic visual understanding",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2610.31494v1",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r172",
+      "title": "EvoAgentBench: Benchmarking agent self-evolution via ability transfer",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2607.05202v1",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r173",
+      "title": "Code Llama: Open Foundation Models for Code",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2308.12950",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r174",
+      "title": "DeepSeek-Coder-V2: Breaking the Barrier of Closed-Source Models in Code Intelligence",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2406.11931",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r175",
+      "title": "CodeRL: Mastering Code Generation through Pretrained Models and Deep Reinforcement Learning",
+      "year": "2022",
+      "url": "https://arxiv.org/abs/2207.01780",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r176",
+      "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2501.12948v1",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    },
+    {
+      "citation_key": "r177",
+      "title": "InterCode: Standardizing and Benchmarking Interactive Coding with Execution Feedback",
+      "year": "2023",
+      "url": "https://arxiv.org/abs/2306.14898",
+      "application_section_mentions": [],
+      "benchmark_section_mentions": [],
+      "legacy_catalog_matches": [],
+      "metadata_status": "transcribed_from_manuscript_bibliography"
+    }
+  ]
+}
