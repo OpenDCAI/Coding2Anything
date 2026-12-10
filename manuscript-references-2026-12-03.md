@@ -1,6 +1,6 @@
 # December 3 manuscript reference index
 
-[Manuscript revision](revision-2026-12-03.md) · [Machine-readable reference inventory](manuscript-references-2026-12-03.json) · [Existing curated catalog](catalog-evidence.md)
+[Published arXiv version](https://arxiv.org/abs/2612.11844) · [Machine-readable reference inventory](manuscript-references-2026-12-03.json) · [Existing curated catalog](catalog-evidence.md)
 
 This index transcribes all 177 entries from the reviewed manuscript bibliography, preserving its citation numbering and source URLs. It records references mentioned by the source files of the seven application sections and their domain benchmark subsections. A reference mentioned in a benchmark subsection may be a method, background work or tool rather than a benchmark itself. Publication years are those printed in the bibliography, not necessarily first-release years. Metadata and external URLs have not been independently reverified in this pass.
 
