@@ -6,6 +6,25 @@
 
 Coding agents can write and execute programs to create artifacts, construct environments, and operate tools. This survey examines how those programs specify what happens, how execution provides feedback, and how to evaluate whether the resulting artifact or action satisfies the user’s request.
 
+[Paper](https://arxiv.org/abs/2612.11844) · [Domains](#read-by-domain) · [Figures](#figures) · [Citation](#citation)
+
+## Figures
+
+### How Coding2Anything works
+
+![Coding2Anything framework linking user requests, executable code, domain tools, and verified outputs](https://arxiv.org/html/2612.11844v1/fig02_code2anything_overview_newlayout.png)
+
+The framework traces how a coding agent turns task intent into programs that run in domain-specific tools and produce observable results.
+
+<details>
+<summary>Research landscape and open questions</summary>
+
+![Research landscape across seven application domains](https://arxiv.org/html/2612.11844v1/fig01_research_landscape.png)
+
+![Research questions on reliability, persistence, transfer, and value](https://arxiv.org/html/2612.11844v1/fig_sec6_questions.png)
+
+</details>
+
 ## Read by domain
 
 | Application domain | Examples covered |
@@ -19,6 +38,11 @@ Coding agents can write and execute programs to create artifacts, construct envi
 | [Research software and scientific workflows](https://arxiv.org/html/2612.11844v1#S5.SS7) | Reproducible analysis, experiments, and formal reasoning |
 
 For cross-domain comparisons, see [Methodologies](https://arxiv.org/html/2612.11844v1#S3), [Benchmarks and Empirical Performance](https://arxiv.org/html/2612.11844v1#S4), and [Discussion and Future Directions](https://arxiv.org/html/2612.11844v1#S6).
+
+
+## Contribute
+
+If you find a missing paper, benchmark, or correction, [open an issue](https://github.com/OpenDCAI/Coding2Anything/issues/new). Include the primary source and the relevant application domain.
 
 ## Authors
 
