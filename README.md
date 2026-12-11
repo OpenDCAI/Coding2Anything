@@ -10,7 +10,7 @@
 
 Coding agents can write and execute programs to create artifacts, construct environments, and operate tools. This survey examines how those programs specify what happens, how execution provides feedback, and how to evaluate whether the resulting artifact or action satisfies the user’s request.
 
-[Paper](https://arxiv.org/abs/2612.11844) · [Domains](#read-by-domain) · [Figures](#figures) · [Companion materials](#companion-materials) · [Citation](#citation)
+[中文导读](README.zh-CN.md) · [Literature updates](LITERATURE_UPDATES.md) · [Domains](#read-by-domain) · [Figures](#figures) · [Companion materials](#companion-materials) · [Citation](#citation)
 
 ## Figures
 
@@ -54,13 +54,15 @@ For cross-domain comparisons, see [Methodologies](https://arxiv.org/html/2612.11
 
 ## Contribute
 
-If you find a missing paper, benchmark, or correction, [open an issue](https://github.com/OpenDCAI/Coding2Anything/issues/new). Include the primary source and the relevant application domain.
+If you find a missing paper, benchmark, or correction, [open an issue](https://github.com/OpenDCAI/Coding2Anything/issues/new). See the [contribution guide](CONTRIBUTING.md) for what to include.
 
 ## Authors
 
 Ke Wang, Jingtong Tan, Chengyu Shen, Zhen Hao Wong, Runming He, Haoyuan Liang, Xi Chen, Dave Christian Thio, Yunpu Xu, Guowen Li, Qiuyan Sun, Zhen Huang, Yizhi Gao, Yukang Huo, Fanyu Lin, Xinyu Liu, Bohan Zeng, Zhou Liu, Hongcheng Gao, Shipeng Luo, Guanting Dong, Gangtao Xin, Chong Chen, Zhenyu Liu, and Wentao Zhang.
 
 ## Citation
+
+GitHub provides APA and BibTeX exports through the [citation file](CITATION.cff).
 
 ```bibtex
 @misc{wang2026coding2anything,
