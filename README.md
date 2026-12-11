@@ -2,6 +2,8 @@
 
 **Code as an Interface for Generation**
 
+> 🏆 **[#1 on Hugging Face Daily Papers](https://huggingface.co/papers/date/2026-12-10)** · December 10, 2026
+
 [arXiv:2612.11844](https://arxiv.org/abs/2612.11844) · [HTML](https://arxiv.org/html/2612.11844v1) · [PDF](https://arxiv.org/pdf/2612.11844) · [Hugging Face](https://huggingface.co/papers/2612.11844)
 
 Coding agents can write and execute programs to create artifacts, construct environments, and operate tools. This survey examines how those programs specify what happens, how execution provides feedback, and how to evaluate whether the resulting artifact or action satisfies the user’s request.
