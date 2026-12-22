@@ -58,7 +58,7 @@ If you find a missing paper, benchmark, or correction, [open an issue](https://g
 
 ## Authors
 
-Ke Wang, Jingtong Tan, Chengyu Shen, Zhen Hao Wong, Runming He, Haoyuan Liang, Xi Chen, Dave Christian Thio, Yunpu Xu, Guowen Li, Qiuyan Sun, Zhen Huang, Yizhi Gao, Yukang Huo, Fanyu Lin, Xinyu Liu, Bohan Zeng, Zhou Liu, Hongcheng Gao, Shipeng Luo, Guanting Dong, Gangtao Xin, Chong Chen, Zhenyu Liu, and Wentao Zhang.
+Ke Wang, Jingtong Tan, Chengyu Shen, Zhen Hao Wong, Runming He, Haoyuan Liang, Xi Chen, Dave Christian Thio, Yunpu Xu, Guowen Li, Qiuyan Sun, Zhen Huang, Yizhi Gao, Yukang Huo, Fanyu Lin, Xinyu Liu, Bohan Zeng, Zhou Liu, Hongcheng Gao, Shipeng Luo, Gangtao Xin, Chong Chen, Zhenyu Liu, and Wentao Zhang.
 
 ## Citation
 
@@ -72,7 +72,7 @@ GitHub provides APA and BibTeX exports through the [citation file](CITATION.cff)
                    and Xu, Yunpu and Li, Guowen and Sun, Qiuyan and Huang, Zhen
                    and Gao, Yizhi and Huo, Yukang and Lin, Fanyu and Liu, Xinyu
                    and Zeng, Bohan and Liu, Zhou and Gao, Hongcheng and Luo, Shipeng
-                   and Dong, Guanting and Xin, Gangtao and Chen, Chong and Liu, Zhenyu
+                   and Xin, Gangtao and Chen, Chong and Liu, Zhenyu
                    and Zhang, Wentao},
   year          = {2026},
   eprint        = {2612.11844},
